@@ -60,6 +60,7 @@
 <body id="page-top">
 
   <!-- Navigation for project subpages-->
+  <!-- build:nav -->
   <nav id="mainNav"
        class="navbar navbar-expand-lg navbar-light fixed-top">
     <div class="container">
@@ -76,12 +77,13 @@
         </span>
       </div>
 
-      <a href="/index.html">
+      <a href="/">
         ← Back
       </a>
     </div>
     <!--  /.container -->
   </nav>
+  <!-- /build:nav -->
 
 
   <section class="text-center content-offset-nav">
@@ -234,6 +236,7 @@
   </section>
 
 
+  <!-- build:pager -->
   <ul class="list-inline container text-center pt-1">
     <li class="list-inline-item">
       <a href="#" onclick="history.back(); return false;">
@@ -246,23 +249,10 @@
       </a>
     </li>
   </ul>
+  <!-- /build:pager -->
 
 
-  <footer>
-    <div class="container text-center">
-      <p>
-        © Ján Dugovič <current-year></current-year>
-
-        <a href="https://github.com/demoklion/jandu"
-           class="pl-5"
-           target="_blank">
-
-          <br class="d-sm-none">
-
-          Fork me on GitHub 🐙🐈</a>
-      </p>
-    </div>
-  </footer>
+  <site-footer></site-footer>
 
 
   <!--  SCRIPTS   -->
@@ -274,6 +264,7 @@
 
   <!-- No ScrollSpy needed on project pages - clean -->
   <script src="js/components.js" defer></script>
+  <script src="js/webmcp.js" defer></script>
 
 
 

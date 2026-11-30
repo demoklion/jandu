@@ -28,24 +28,41 @@
     website: 'https://jandu.top/'
   };
 
-  /** Portfolio case studies. Keep in sync with the "Work" section of index.html. */
+  /** Portfolio case studies. Generated from projects.json by scripts/build.js. */
+  // build:projects
   const PROJECTS = [
     {
-      title: 'Golem Design System',
-      url: 'https://jandu.top/project1.html',
+      title: "Charles University Design System",
+      url: "https://jandu.top/project4.html",
+      summary: "Design system for the renewal of a university student information system, built from nothing, with documentation in Notion."
+    },
+    {
+      title: "Golem Design System",
+      url: "https://jandu.top/project1.html",
       summary: "Major design system to support a bank's new services offering. Covers target, role, and artifacts."
     },
     {
-      title: 'Začni učit!',
-      url: 'https://jandu.top/project2.html',
-      summary: 'Complex web app for an education NGO. Covers target, role, and artifacts.'
+      title: "HeO",
+      url: "https://jandu.top/project3.html",
+      summary: "ERP software redesign. Covers problem, barriers, process, and result."
     },
     {
-      title: 'HeO',
-      url: 'https://jandu.top/project3.html',
-      summary: 'ERP software redesign. Covers problem, barriers, process, and result.'
+      title: "Generali Design System",
+      url: "https://jandu.top/project6.html",
+      summary: "Design system for an insurer with several themes, made ready for coding agents."
+    },
+    {
+      title: "CARDS Library Platform",
+      url: "https://jandu.top/project5.html",
+      summary: "Two public tenders for the design system of a shared platform used by Czech academic libraries. Work in progress."
+    },
+    {
+      title: "Začni učit!",
+      url: "https://jandu.top/project2.html",
+      summary: "Complex web app for an education NGO. Covers target, role, and artifacts."
     }
   ];
+  // /build:projects
 
   navigator.modelContext.registerTool({
     name: 'get_contact_info',

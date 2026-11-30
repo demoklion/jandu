@@ -1,0 +1,63 @@
+{
+  "_readme": "Single source for the project list. Edit here, then run `npm run build`. It rewrites the Work section of index.html, sitemap.xml, the project list in js/webmcp.js, and the shared nav and Back/Next links in every project page. Order matters: tiles first, then archive, in this order; Next Project follows the same order and loops.",
+  "home": { "lastmod": "2026-11-30" },
+  "projects": [
+    {
+      "page": "project4.html",
+      "title": "Charles University Design System",
+      "placement": "tile",
+      "emoji": "🎓",
+      "tileText": "Design system for a student information system renewal. Inside: target, my role, artifacts.",
+      "summary": "Design system for the renewal of a university student information system, built from nothing, with documentation in Notion.",
+      "lastmod": "2026-11-21",
+      "priority": "0.8"
+    },
+    {
+      "page": "project1.html",
+      "title": "Golem Design System",
+      "placement": "tile",
+      "emoji": "💠",
+      "tileText": "Major DS to support a bank's new services offering. Inside: target, my role, artifacts.",
+      "summary": "Major design system to support a bank's new services offering. Covers target, role, and artifacts.",
+      "lastmod": "2026-07-04",
+      "priority": "0.8"
+    },
+    {
+      "page": "project3.html",
+      "title": "HeO",
+      "placement": "tile",
+      "emoji": "🗃️",
+      "tileText": "<span class=\"small-caps\">erp sw</span> redesign. Inside: problem, barriers, process, result.",
+      "summary": "ERP software redesign. Covers problem, barriers, process, and result.",
+      "lastmod": "2026-07-04",
+      "priority": "0.8"
+    },
+    {
+      "page": "project6.html",
+      "title": "Generali Design System",
+      "placement": "archive",
+      "archiveText": "design system for an insurer with several themes, made ready for coding agents",
+      "summary": "Design system for an insurer with several themes, made ready for coding agents.",
+      "lastmod": "2026-11-30",
+      "priority": "0.8"
+    },
+    {
+      "page": "project5.html",
+      "title": "CARDS Library Platform",
+      "placement": "archive",
+      "archiveText": "design system tenders for a shared library platform (work in progress)",
+      "summary": "Two public tenders for the design system of a shared platform used by Czech academic libraries. Work in progress.",
+      "lastmod": "2026-11-24",
+      "priority": "0.6"
+    },
+    {
+      "page": "project2.html",
+      "title": "Začni učit!",
+      "placement": "archive",
+      "archiveText": "complex web app for an edu NGO",
+      "summary": "Complex web app for an education NGO. Covers target, role, and artifacts.",
+      "lastmod": "2026-07-04",
+      "priority": "0.8"
+    }
+  ]
+}
