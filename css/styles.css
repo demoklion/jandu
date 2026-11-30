@@ -1104,3 +1104,131 @@ footer p {
 .work-archive a:focus-visible {
   color: #fff;
 }
+
+/* Case study diagrams and tables built in HTML, so their text stays accessible */
+.visually-hidden {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.flow {
+  margin: 0 0 1.5rem;
+}
+
+.flow-steps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.flow-step {
+  position: relative;
+  margin-top: 2.25rem;
+  padding: 0.75rem 1rem;
+  border: 1.5px solid var(--flow-c, #9aa0a6);
+  border-radius: 10px;
+  background: var(--flow-bg, #1b1e20);
+}
+
+.flow-step:first-child {
+  margin-top: 0;
+}
+
+.flow-step + .flow-step::before {
+  content: "";
+  position: absolute;
+  left: 2rem;
+  top: calc(-2.25rem - 1.5px);
+  height: 2.25rem;
+  border-left: 2px solid #9aa0a6;
+}
+
+.flow-step + .flow-step::after {
+  content: "";
+  position: absolute;
+  left: calc(2rem - 5px);
+  top: -9px;
+  border: 6px solid transparent;
+  border-top-color: #9aa0a6;
+}
+
+.flow-in {
+  position: absolute;
+  left: 2.75rem;
+  top: -1.75rem;
+  font-size: 0.8rem;
+  color: #b4b9be;
+}
+
+.flow-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 0.6rem;
+}
+
+.flow-tag {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 0.1rem 0.45rem;
+  border-radius: 4px;
+  background: var(--flow-c, #9aa0a6);
+  color: #131516;
+}
+
+.flow-step strong {
+  font-size: 1.05rem;
+  color: #f4f5f6;
+}
+
+.flow-loc {
+  margin-left: auto;
+  font-size: 0.8rem;
+  color: #b4b9be;
+}
+
+.flow-note {
+  margin: 0.4rem 0 0;
+  font-size: 0.9rem;
+  color: #d3d6d9;
+}
+
+.flow-stop {
+  margin: 0.6rem 0 0;
+  padding: 0.4rem 0.6rem;
+  border: 1.5px dashed #ff6b66;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  color: #ff9a96;
+}
+
+.flow-figma { --flow-c: #a97bff; --flow-bg: #221b2e; }
+.flow-agent { --flow-c: #8e90f2; --flow-bg: #1c1d33; }
+.flow-ci { --flow-c: #e8a33c; --flow-bg: #2a2014; }
+.flow-code { --flow-c: #5aaee8; --flow-bg: #142330; }
+.flow-audit { --flow-c: #3cc48a; --flow-bg: #132a20; }
+
+.pair-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem 1rem;
+}
+
+.pair-cell img {
+  display: block;
+  width: 100%;
+  border-radius: 8px;
+}
+
+.pair-label {
+  margin: 0 0 0.35rem;
+  font-size: 0.85rem;
+  color: #b4b9be;
+}
+
