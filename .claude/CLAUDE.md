@@ -34,6 +34,11 @@ npm run minify-css  # Minifies to styles.min.css
 ```
 **Commit both files together.**
 
+### Projects list (single source)
+`projects.json` holds every case study: title, tile or archive, order, texts, sitemap date.
+Edit it, then run `npm run build`. It rewrites the marked regions (`<!-- build:work -->`, `<!-- build:nav -->`, `<!-- build:pager -->`, `// build:projects`) in index.html, the project pages and js/webmcp.js, and the whole sitemap.xml. Never edit those regions by hand: pre-push runs `node scripts/build.js --check` and blocks a stale push.
+New project page: copy an existing projectN.html (it already has the markers), add an entry to projects.json, run the build.
+
 ### Testing
 ```bash
 npx playwright test tests/visual-regression.spec.js
